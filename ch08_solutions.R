@@ -220,5 +220,5 @@ print(anova(fit838_grs))
 print(round(summary(fit838_grs)$coefficients, 4))
 # Check alias correlation of R with G*S
 cor_R_GS <- cor(d838$R, d838$G * d838$S)
-cat(sprintf("Correlation(R, G*S) = %.4f (Matches Montgomery: -0.60!)\n", cor_R_GS))
+cat(sprintf("Correlation(R, G*S) = %.4f\n", cor_R_GS))
 cat("DONE Chapter 8.\n")
